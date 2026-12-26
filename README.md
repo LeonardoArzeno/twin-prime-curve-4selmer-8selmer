@@ -4,7 +4,7 @@
 **Date:** December 26, 2026 (`v1.1.0`)  
 **MSC 2020:** `Primary 11G05; Secondary 11G40, 11R11, 11Y50`  
 **Repository:** https://github.com/LeonardoArzeno/twin-prime-curve-4selmer-8selmer  
-**Zenodo DOI:** [10.5281/zenodo.25648969](https://doi.org/10.5281/zenodo.25648969) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648969.svg)](https://doi.org/10.5281/zenodo.25648969)
+**Zenodo DOI:** [10.5281/zenodo.25649329](https://doi.org/10.5281/zenodo.25649329) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25649329.svg)](https://doi.org/10.5281/zenodo.25649329)
 
 ## Overview
 
